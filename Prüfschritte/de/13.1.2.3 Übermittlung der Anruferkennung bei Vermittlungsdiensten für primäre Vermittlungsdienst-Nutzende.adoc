@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.2.3 Übermittlung der Anruferkennung bei Relaisdiensten für Relaisdienst-Hauptnutzer
+= Prüfschritt 13.1.2.3 Übermittlung der Anruferkennung bei Vermittlungsdiensten für primäre Vermittlungsdienst-Nutzende
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
