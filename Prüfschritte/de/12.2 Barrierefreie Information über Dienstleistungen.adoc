@@ -1,4 +1,4 @@
-= Prüfschritt 12.2 Barrierefreie Informationen über Dienste
+= Prüfschritt 12.2 Barrierefreie Information über Dienstleistungen
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
