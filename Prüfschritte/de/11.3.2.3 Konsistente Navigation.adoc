@@ -13,21 +13,21 @@ Gesuchtes wird leichter gefunden.
 
 == Wie wird geprüft?
 
-=== Anwendbarkeit des Prüfschritts
+=== 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar wenn die App Teil einer Gruppe von Apps ist.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist.
 
-=== Prüfung
+=== 2. Prüfung
 
-* Ausgehend von der Startansicht der App verschiedene Bereiche des Angebots
-  aufsuchen, dabei wenn möglich unterschiedliche Navigationsmechanismen
-  verwenden (Menüs, Direktlinks, Breadcrumb, Teaser oder Suche).
-* Prüfen, ob Navigationsmechanismen und Menüeinträge in verschiedenen
-  Bereichen der Anwendung gleich angeordnet und gestaltet sind.
+* Prüfen, ob Navigationsmechanismen und Menüeinträge der App denen anderer Apps in der Gruppe von Apps gleichen, also Elemente in gleicher Reihenfolge angeordnet sind. Das gegebenenfalls durch Unterschiede im Funktionsumfang bedingte Fehlen oder Hinzukommen von Navigationselementen ist dabei nicht als Fehler zu betrachten.
 
-=== Bewertung
+=== 3. Hinweise
+Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Navigation innerhalb von Gruppen von Ansichten wird nicht verlangt, Dennoch können hierzu Hinweise gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
 
-* Bewertung als nicht oder teilweise erfüllt immer erläutern!
+=== 4. Bewertung
+==== Erfüllt
+
+*  Navigationsmechanismen und Menüeinträge der App gleichen denen anderer Apps in der Gruppe.
 
 == Einordnung des Prüfschritts
 
