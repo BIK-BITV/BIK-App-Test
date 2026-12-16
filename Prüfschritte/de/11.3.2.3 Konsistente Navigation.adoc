@@ -4,11 +4,11 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Navigationsmechanismen sollen innerhalb der Anwendungssoftware einheitlich sein.
+Navigationsmechanismen sollen innerhalb einer Gruppe gleichartiger bzw. zusammengehöriger Apps einheitlich sein.
 
 ==  Warum wird das geprüft?
 
-Eine einheitliche Navigation innerhalb der App erleichtert das Verständnis,
+Eine einheitliche Navigation innerhalb einer Gruppe gleichartiger bzw. zusammengehöriger Apps erleichtert das Verständnis der Naivgationsmechanismen,
 Gesuchtes wird leichter gefunden.
 
 == Wie wird geprüft?
