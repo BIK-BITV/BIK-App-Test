@@ -23,7 +23,7 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist.
 * Das gegebenenfalls durch Unterschiede im Funktionsumfang bedingte Fehlen oder Hinzukommen von Navigationselementen ist dabei nicht als Fehler zu betrachten.
 
 === 3. Hinweise
-Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Navigationsmechanismen innerhalb von Gruppen von Ansichten wird nicht verlangt, Dennoch können hierzu Hinweise gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
+Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Navigationsmechanismen innerhalb von Gruppen von Ansichten einer App wird nicht verlangt, Dennoch können hierzu Hinweise gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
 
 === 4. Bewertung
 ==== Erfüllt
