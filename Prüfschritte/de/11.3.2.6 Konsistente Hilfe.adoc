@@ -56,12 +56,10 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist und 
 
 === Abgrenzung zu anderen Prüfschritten#
 
-==== Abgrenzung zu 11.3.3.4 "Konsistente Navigation" und 11.2.4.3 Schlüssige Reihenfolge bei Tastaturbedienung
+==== Abgrenzung zu 11.1.3.2 "Bedeutungsvolle Reihenfolge" und 11.2.4.3 "Fokus-Reihenfoge"
 
-Für die Prüfung dieser Anforderung wird die linearisierte Reihenfolge betrachtet. Idealerweise sollte sie mit der visuellen Reihenfolge übereinstimmen und in den 
-meisten Fällen wird dies auch der Fall sein. 
-Wenn die programmatische Reihenfolge konsistent ist, diese aber nicht mit der visuellen Reihenfolge übereinstimmt, dann sollte dies separat bei 9.1.3.2 Sinnvolle Reihenfolge und 9.2.4.3 Schlüssige Reihenfolge 
-bei Tastaturbedienung bewertet werden.
+Für die Prüfung dieser Anforderung wird die linearisierte Reihenfolge betrachtet. Idealerweise sollte sie mit der visuellen Reihenfolge übereinstimmen und in den meisten Fällen wird dies auch der Fall sein. 
+Wenn die programmatische Reihenfolge konsistent ist, diese aber nicht mit der visuellen Reihenfolge übereinstimmt, dann sollte dies separat bei 9.1.3.2 Sinnvolle Reihenfolge und 9.2.4.3 Schlüssige Reihenfolge  bei Tastaturbedienung bewertet werden.
 
 === Einordnung des Prüfschritts nach WCAG 2.2
 
