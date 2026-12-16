@@ -83,4 +83,4 @@ Das Dokument https://www.w3.org/TR/wcag2ict-22/[Guidance on Applying WCAG 2 to N
 
 === Einordnung des Prüfschritts gemäß Hinweisen der Mobile Accessibility Task Force
 
-Die Mobile Accessibility Task Force diskutiert abweichend von WCAG2ICT die Anwendung des Prüfschritts auf Hilfemechanismen innerhalb einer Gruppe von Ansichten der zu prüfenden App vor siehe die Diskussion in https://github.com/w3c/matf/issues/43[Success Criterion 3.2.6 - Consistent Help - Level A] 
+Die Mobile Accessibility Task Force diskutiert abweichend von WCAG2ICT die Anwendung des Prüfschritts auf Hilfemechanismen innerhalb einer Gruppe von Ansichten der zu prüfenden App vor - siehe die Diskussion in https://github.com/w3c/matf/issues/43[Success Criterion 3.2.6 - Consistent Help - Level A] 
