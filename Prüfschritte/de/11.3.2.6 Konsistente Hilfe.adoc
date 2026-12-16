@@ -40,19 +40,23 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist und 
 
 === 3. Hinweise
 
-Der normative Text beschränkt die Prüfung auf den Vergleich mit den Hilfe-Mmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Hilfe-Mechanismen innerhalb von Gruppen von Ansichten einer App wird nicht verlangt. Dennoch können, wenn in diesem Bereich Mängel auffallen, hier Hinweise dazu gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
+* Der normative Text beschränkt die Prüfung auf den Vergleich mit den Hilfe-Mmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Hilfe-Mechanismen innerhalb von Gruppen von Ansichten einer App wird nicht verlangt. Dennoch können, wenn in diesem Bereich Mängel auffallen, hier Hinweise dazu gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
+* Es wird nicht verlangt, dass es einen Hilfe-Mechanismus gibt, nur, dass er in einer Gruppe von Apps an gleicher relativer Position zu finden ist. 
+* Falls funktionsbedingt in anderen Apps der Gruppe Elemente vor oder nach dem Hilfemenchanismus hinzukommen oder fehlen, ist dies nicht als Fehler im Sinne des Prüfschritts zu betrachten.
 
 === 4. Bewertung
 
-==== Nicht erfüllt
+=== 4. Bewertung
+==== Erfüllt
 
-Der Hilfemechanismus ist innerhalb einer Gruppe von Ansichten an unterschiedlichen Stellen positioniert.
+*  Hilfe-Mechanismen der App gleichen denen anderer Apps in der Gruppe von Apps.
+
 
 == Einordnung des Prüfschritts
 
 === Abgrenzung zu anderen Prüfschritten#
 
-==== Abgrenzung zu 11.1.3.2 "Sinnvolle Reihenfolge" und 11.2.4.3 Schlüssige Reihenfolge bei Tastaturbedienung
+==== Abgrenzung zu 11.3.3.4 "Konsistente Navigation" und 11.2.4.3 Schlüssige Reihenfolge bei Tastaturbedienung
 
 Für die Prüfung dieser Anforderung wird die linearisierte Reihenfolge betrachtet. Idealerweise sollte sie mit der visuellen Reihenfolge übereinstimmen und in den 
 meisten Fällen wird dies auch der Fall sein. 
