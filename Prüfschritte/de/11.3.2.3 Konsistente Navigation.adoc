@@ -15,7 +15,7 @@ Gesuchtes wird leichter gefunden.
 
 === Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist immer anwendbar
+Der Prüfschritt ist anwendbar wenn die App Teil einer Gruppe von Apps ist.
 
 === Prüfung
 
@@ -57,27 +57,8 @@ Der Prüfschritt ist immer anwendbar
 
 ==  Quellen
 
-=== Die WCAG 2.1 zur Bedeutung einheitlicher Navigation und der Berechtigung abweichender Bereichsnavigation
+=== WCAG2ICT
+
 
 [.BLOCK_LANG_EN]
 --
-Ensuring that repeated components occur in the same order on each page of a
-site helps users become comfortable that they will able to predict where they
-can find things on each page.
-This helps users with cognitive limitations, users with low vision, users with
-intellectual disabilities, and also those who are blind.
-
-(...) Individuals with low vision who use screen magnification to display a
-small portion of the screen at a time often use visual cues and page
-boundaries to quickly locate repeated content.
-Presenting repeated content in the same order is also important for visual
-users who use spatial memory or visual cues within the design to locate
-repeated content.
-
-It is important to note that the use of the phrase "same order" in this
-section is not meant to imply that subnavigation menus cannot be used or that
-blocks of secondary navigation or page structure cannot be used. (...)
---
-
-* Quelle: https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html[
-Consistent Navigation: Understanding SC 3.2.3]
