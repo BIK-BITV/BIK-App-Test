@@ -54,11 +54,6 @@ Wiederholt genutzte Elemente der App, etwa Navigationsmechanismen oder die Suche
   G197: Using labels, names, and text alternatives consistently for content
   that has the same functionality]
 
-===== HTML Techniques
-
-* https://www.w3.org/WAI/WCAG22/Techniques/html/H70.html[
-  H70: Using frame elements to group blocks of repeated material]
-
 ===== Failures
 
 * https://www.w3.org/WAI/WCAG22/Techniques/failures/F31.html[
