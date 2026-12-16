@@ -17,7 +17,7 @@ Der Prüfschritt ist anwendbar, wenn die Ansicht der App Teil eines Autorenwerkz
 
 === 2. Prüfung
 
-. Mit der Autorenfunkiton Inhalte erstellen und dabei vorhandene Auszeichnungsmöglichkeiten nicht nutzen, z.B.:
+. Mit der Autorenfunktion Inhalte erstellen und dabei vorhandene Auszeichnungsmöglichkeiten nicht nutzen, z.B.:
 
 * Vorhandene Felder für Überschriften leer lassen, Überschriftenauszeichung von Text-Editoren nicht nutzen
 
