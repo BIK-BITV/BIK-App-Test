@@ -44,8 +44,6 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist und 
 * Falls funktionsbedingt in anderen Apps der Gruppe Elemente vor oder nach dem Hilfemenchanismus hinzukommen oder fehlen, ist dies nicht als Fehler im Sinne des Prüfschritts zu betrachten.
 
 === 4. Bewertung
-
-=== 4. Bewertung
 ==== Erfüllt
 
 *  Hilfe-Mechanismen der App gleichen denen anderer Apps in der Gruppe von Apps.
