@@ -30,7 +30,7 @@ Wiederholt genutzte Elemente der App, etwa Navigationsmechanismen oder die Suche
 
 === Abgrenzung vom gleichen Prüfschritt im WCAG2ICT-Prüfverfahren
 
-* Während es in diesem Prüfschritt darum geht, ob die eingesetzten Navigationsmechanismen einer App durchgängig einheitliche Bezeichnungen verwendet werden, wird im entsprechenden Prüfschritt des WCAG2ICT Verfahrens gemäß dem https://www.w3.org/TR/wcag2ict-22/[aktualisierten WCAG2ICT-Dokument] ein Vergleich zwischen den Navigationsmechanismen verschiedener Apps innerhalb einer Gruppe von Aps (set of software) angestrebt. Damit ist in diesem Verfahren der Prüfschritt sehr häufig nicht anwendbar.
+* Während es in diesem Prüfschritt darum geht, ob die eingesetzten Navigationsmechanismen einer App durchgängig einheitliche Bezeichnungen verwendet werden, wird im entsprechenden Prüfschritt des WCAG2ICT Verfahrens gemäß dem https://www.w3.org/TR/wcag2ict-22/[aktualisierten WCAG2ICT-Dokument] in den Hinweisen zur https://www.w3.org/TR/wcag2ict-22/#consistent-identification[Anwendung der Anforderung 3.2.4 Konsistent Identification auf Software] ein Vergleich zwischen den Navigationsmechanismen verschiedener Apps innerhalb einer Gruppe von Apps (set of software) vorgenommen. Damit ist in diesem Verfahren der Prüfschritt sehr häufig nicht anwendbar, da die meisten Apps nicht als Teil einer Gruppe von Apps zu betrachten sind.
 
 === Einordnung des Prüfschritts nach WCAG 2.2
 
