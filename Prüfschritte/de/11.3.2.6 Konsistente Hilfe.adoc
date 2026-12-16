@@ -40,16 +40,7 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist und 
 
 === 3. Hinweise
 
-* Bei der Prüfung dieser Anforderung ist der Hilfe-Mechanismus relativ zum übrigen Inhalt zu betrachten, 
-das bedeutet, relativ zu anderem Inhalt, der ebenfalls auf jeder Seite wiederholt wird.  
-Zum Beispiel: Inhalte, die auf allen Ansichten  vorhanden sind und vor dem Hilfe-Mechanismus stehen, 
-sollen auch auf der zu testenden Ansicht vor dem Hilfe-Mechanismus stehen.
-* Eine "Gruppe von Ansichten" im Sinne dieses Prüfschritts kann auch ein Teil einer App sein. 
-Eine "Gruppe von Ansichten" ist häufig durch einen gemeinsamen Zweck gekennzeichnet, 
-beispielsweise ein bestimmter Prozess wie schrittweise Formulareingaben oder ein Tutorial.
-* Der Prüfschritt ist auch erfüllt, wenn sich der Hilfemechanismus auf manchen Seiten in einem Aufklappelement (disclosure) befindet.
-* Mit "Konsistente Hilfe" sind nicht bestimmte kontextspezifische Hilfestellungen wie der Anleitungstext in einem Formular gemeint. 
-
+Der normative Text beschränkt die Prüfung auf den Vergleich mit den Hilfe-Mmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Hilfe-Mechanismen innerhalb von Gruppen von Ansichten einer App wird nicht verlangt. Dennoch können, wenn in diesem Bereich Mängel auffallen, hier Hinweise dazu gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
 
 === 4. Bewertung
 
