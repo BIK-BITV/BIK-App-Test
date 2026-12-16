@@ -40,7 +40,7 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist und 
 
 === 3. Hinweise
 
-* Der normative Text beschränkt die Prüfung auf den Vergleich mit den Hilfe-Mmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Hilfe-Mechanismen innerhalb von Gruppen von Ansichten einer App wird nicht verlangt. Dennoch können, wenn in diesem Bereich Mängel auffallen, hier Hinweise dazu gegeben werden. Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
+* Der normative Text beschränkt die Prüfung auf den Vergleich mit den Hilfe-Mmechanismen anderer Apps in einer Gruppe von Apps (set of software). Die naheliegende Anwendung auf gleichartige Hilfe-Mechanismen innerhalb von Gruppen von Ansichten einer App wird nicht verlangt.
 * Es wird nicht verlangt, dass es einen Hilfe-Mechanismus gibt, nur, dass er in einer Gruppe von Apps an gleicher relativer Position zu finden ist. 
 * Falls funktionsbedingt in anderen Apps der Gruppe Elemente vor oder nach dem Hilfemenchanismus hinzukommen oder fehlen, ist dies nicht als Fehler im Sinne des Prüfschritts zu betrachten.
 
