@@ -4,10 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn eine App einen Hilfe-Mechanismus anbietet 
-und dieser Mechanismus innerhalb einer Gruppe von Seiten mit gemeinsamem Zweck vorhanden ist, 
-dann soll diese Hilfe in der gleichen relativen Reihenfolge zu anderen Seiteninhalten positioniert sein 
-(außer die Änderung der Reihenfolge wird durch die Nutzenden ausgelöst).
+Hilfe-Mechanismen sollen innerhalb einer Gruppe gleichartiger bzw. zusammengehöriger Apps einheitlich sein.
 
 Unter Hilfe-Mechanismen sind zu verstehen:
 
@@ -19,9 +16,9 @@ Unter Hilfe-Mechanismen sind zu verstehen:
 == Warum wird das geprüft
 
 Ist ein Hilfemechanismus zur Erfüllung einer Aufgabe vorhanden, sollen Nutzende diesen auch finden können. 
-Dies ist einfacher, wenn die Hilfe seitenübergreifend an einer einheitlichen Stelle positioniert ist. 
-Befindet sich beispielsweise ein Link in der Kopfzeile, ist dieser leichter zu finden, 
-wenn er auch auf den anderen Seiten in der Kopfzeile positioniert ist.
+Dies ist einfacher, wenn die Hilfe in einer Gruppe zusammengehöriger Apps an einer einheitlichen Stelle positioniert ist. 
+Befindet sich beispielsweise ein Element in der Kopfzeile, ist dieser leichter zu finden, 
+wenn er auch bei anderen Apps der Gruppe von Apps in der Kopfzeile positioniert ist.
 
 Diese Anforderung hilft Nutzenden mit kognitiven Einschränkungen. 
 Sie können sich besser auf die zu bewältigende Aufgabe konzentrieren und werden die Aufgabe erfolgreicher bewerkstelligen können, 
@@ -33,13 +30,13 @@ aber wenn sie vorhanden ist, dann muss sie konsistent positioniert sein.
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn dir App innerhalb einer Gruppe von Ansichten wiederholt einen Hilfe-Mechanismus anbietet.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist und einen Hilfe-Mechanismus anbietet.
 
 === 2. Prüfung
 
-. Prüfen, ob die App innerhalb einer Gruppe von Ansichten wiederholt einen Hilfemechanismus anbietet.
-. Prüfen, ob der Hilfemechanismus an der gleichen Position bezogen auf andere sich ebenfalls wiederholende Ansichten-Inhalte 
-(z.B. Einträge in einer Navigation) platziert ist.
+. Prüfen, ob die App einen Hilfemechanismus anbietet.
+. Prüfen, ob der Hilfemechanismus in anderen Apps der Gruppe vo Apps an der gleichen Position bezogen auf andere sich ebenfalls wiederholende Inhalte 
+(z.B. Einträge inerhalb eines Menüs oder einer Navigationsleiste) platziert ist.
 
 === 3. Hinweise
 
