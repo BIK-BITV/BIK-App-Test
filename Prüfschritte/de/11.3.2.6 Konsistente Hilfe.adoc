@@ -75,3 +75,12 @@ Wenn die programmatische Reihenfolge konsistent ist, diese aber nicht mit der vi
 ===== Sufficient Techniques
 
 * https://www.w3.org/WAI/WCAG22/Techniques/general/G220[G220: Provide a contact-us link in a consistent location]
+
+==  Quellen
+
+=== Einordnung des Prüfschritts nach WCAG2ICT
+Das Dokument https://www.w3.org/TR/wcag2ict-22/[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT), W3C Group Note 11 December 2025] überträgt in den https://www.w3.org/TR/wcag2ict-22/#consistent-help[Anmerkungen zur Anwendung auf Software] die Anforderung so, dass "set of web pages" auf "set of software" übertragen wird. Damit ist der Prüfschritt nur in seltenen Fällen anwendbar, in denen die zu prüfende App sich tatsächlich als Teil einer Gruppe zusammengeghöriger Apps ansehen lässt.
+
+=== Einordnung des Prüfschritts gemäß Hinweisen der Mobile Accessibility Task Force
+
+Die Mobile Accessibility Task Force diskutiert abweichend von WCAG2ICT die Anwendung des Prüfschritts auf Hilfemechanismen innerhalb einer Gruppe von Ansichten der zu prüfenden App vor siehe die Diskussion in https://github.com/w3c/matf/issues/43[Success Criterion 3.2.6 - Consistent Help - Level A] 
