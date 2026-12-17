@@ -31,7 +31,7 @@ Funktionale Elemente der App sind innerhalb einer gleichen Gruppe von Apps konsi
 
 === Abgrenzung vom gleichen Prüfschritt im EN 301 549-basierten App-Prüfverfahren
 
-* Während es in diesem Prüfschritt des WCAG2ICT Verfahrens gemäß dem https://www.w3.org/TR/wcag2ict-22/[aktualisierten WCAG2ICT-Dokument] in den Hinweisen zur https://www.w3.org/TR/wcag2ict-22/#consistent-identification[Anwendung der Anforderung _3.2.4 Consistent Identification_ auf Software] um den Vergleich zwischen den Navigationsmechanismen verschiedener Apps innerhalb einer Gruppe von Apps (set of software) geht, prüft die Umsetzung der gleichen Anforderung im App-Prüfverfahren nach EN 301 549, ob bei den eingesetzten Navigationsmechanismen **der App selbst** durchgängig einheitliche Bezeichnungen verwendet werden.
+* Während es in diesem Prüfschritt des WCAG2ICT Verfahrens gemäß dem https://www.w3.org/TR/wcag2ict-22/[aktualisierten WCAG2ICT-Dokument] in den Hinweisen zur https://www.w3.org/TR/wcag2ict-22/#consistent-identification[Anwendung der Anforderung _3.2.4 Consistent Identification_ auf Software] um den Vergleich zwischen den Navigationsmechanismen verschiedener Apps innerhalb einer Gruppe von Apps (_set of software_) geht, prüft die Umsetzung der gleichen Anforderung im App-Prüfverfahren nach EN 301 549, ob bei den eingesetzten Navigationsmechanismen **der App selbst** durchgängig einheitliche Bezeichnungen verwendet werden.
 
 
 === Einordnung des Prüfschritts nach WCAG 2.2
