@@ -1,1 +1,84 @@
-test
+= Prüfschritt 3.2.3 Konsistente Navigation
+include::include/author.adoc[]
+include::include/attributes.adoc[]
+
+== Was wird geprüft?
+
+Navigationsmechanismen sollen innerhalb einer Gruppe von Ansichten einer App einheitlich sein.
+
+
+==  Warum wird das geprüft?
+
+Eine einheitlicher Aufbau der Navigation innerhalb einer App erleichtert das Verständnis der Naivgationsmechanismen,
+Gesuchtes wird leichter gefunden.
+
+== Wie wird geprüft?
+
+=== 1. Anwendbarkeit des Prüfschritts
+
+Der Prüfschritt ist anwendbar, wenn die App Gruppen gleich oder ähnlich gestalteter Ansichten mit Navigationsamechanismen hat.
+
+=== 2. Prüfung
+
+* Prüfen, ob Navigationsmechanismen und Menüeinträge der App denen anderer Apps in der Gruppe von Apps gleichen, also Elemente in gleicher Reihenfolge angeordnet sind. 
+* Das gegebenenfalls durch Unterschiede im Funktionsumfang bedingte Fehlen oder Hinzukommen von Navigationselementen ist dabei nicht als Fehler zu betrachten.
+
+=== 3. Hinweise
+Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software). Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
+
+=== 4. Bewertung
+==== Erfüllt
+
+*  Navigationsmechanismen und Menüeinträge der App gleichen denen anderer Apps in der Gruppe.
+
+== Einordnung des Prüfschritts
+
+==== Guideline
+
+* https://www.w3.org/TR/WCAG22/#predictable[Guideline 3.2 Make Web pages
+  appear and operate in predictable ways]
+
+==== Success criterion
+
+* https://www.w3.org/TR/WCAG22/#consistent-navigation[3.2.3 Consistent
+  Navigation (Level AA)]
+
+==== Techniques
+
+.General Techniques
+* https://www.w3.org/WAI/WCAG22/Techniques/general/G61.html[G61: Presenting
+  repeated components in the same relative order each time they appear]
+
+==== Failures
+
+* https://www.w3.org/WAI/WCAG22/Techniques/failures/F66.html[F66: Failure of
+  Success Criterion 3.2.3 due to presenting navigation links in a different
+  relative order on different pages]
+
+==  Quellen
+
+=== Einordnung des Prüfschritts nach WCAG2ICT
+Das Dokument https://www.w3.org/TR/wcag2ict-22/[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT), W3C Group Note 11 December 2025] überträgt in den https://www.w3.org/TR/wcag2ict-22/#applying-sc-3-2-3-consistent-navigation-to-non-web-documents-and-software[Anmerkungen zur Anwendung auf Software] die Anforderung so, dass "set of web pages" auf "set of software" übertragen wird. Damit ist der Prüfschritt nur in seltenen Fällen anwendbar, in denen die zu prüfende App sich tatsächlich als Teil einer Gruppe zusammengeghöriger Apps ansehen lässt.
+
+=== Einordnung des Prüfschritts gemäß Hinweisen der Mobile Accessibility Task Force
+
+Die Mobile Accessibility Task Force schlägt abweichend von WCAG2ICT die Anwendung des Prüfschritts auf Navigationsmechanismen auf Gruppen von Ansichten innerhalb der zu prüfenden App vor:
+[.BLOCK_LANG_EN]
+____
+
+https://github.com/w3c/matf/issues/54#issuecomment-6123601269[Proposed text for 3.2.3 Consistent Navigation]
+
+This applies directly as written, and as described in Intent from Understanding Success Criterion 3.2.3, replacing “web pages” with “pages”.
+
+With these substitutions, it would read:
+
+3.2.3 Consistent Navigation: Navigational mechanisms that are repeated on multiple pages within a set of pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.
+
+Note
+
+Examples of navigational mechanisms in mobile applications include tab bars, navigation menus, buttons that open navigation menus, search fields, search buttons, and back buttons within the mobile application.
+
+Example
+
+An application repeats a tab bar on its Home, Search, and Profile pages. On each page, the bar appears below the main content, with its tabs ordered Home, Search, Profile from left to right. In the screen reader reading order, the main content precedes the tabs, which retain that sequence.
+____
