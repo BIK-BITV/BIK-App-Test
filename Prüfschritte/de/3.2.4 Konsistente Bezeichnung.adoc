@@ -14,7 +14,7 @@ Klare und durchgängig verwendete Bezeichnungen für die Navigation und sich wie
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (_set of software_) ist. Im WCAG2ICT-Prüfverfahren der Prüfschritt sehr häufig nicht anwendbar, da die meisten Apps nicht als Teil einer Gruppe von Apps zu betrachten sind.
+Der Prüfschritt ist nur anwendbar, wenn die App Teil einer Gruppe von Apps (_set of software_) ist. Im WCAG2ICT-Prüfverfahren ist der Prüfschritt deshalb sehr häufig nicht anwendbar, da die meisten Apps nicht als Teil einer Gruppe von Apps zu betrachten sind.
 
 === 2. Prüfung
 
