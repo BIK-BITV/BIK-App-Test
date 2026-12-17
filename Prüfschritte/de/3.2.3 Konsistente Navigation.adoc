@@ -13,6 +13,7 @@ Eine einheitlicher Aufbau der Navigation innerhalb einer App erleichtert das Ver
 Gesuchtes wird leichter gefunden.
 
 Beispiele: 
+
 * Eine Gruppe von Ansichten hat ein Navigationsmenü, dass sich über ein Menü-Icon aufrufen lässt
 * Eine Gruppe von Ansichten hat eine Fußleiste mit Schaltflächen, die verschieden Bereiche Öffnen oder gemeinsame Funktionen aufrufen
 * Ein Prozess ist umgesetzt als Abfolge von Ansichten mit wiederholt eingesetzten "Zurück" und "Weiter" Schaltflächen
