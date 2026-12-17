@@ -23,7 +23,10 @@ Der Prüfschritt ist nur anwendbar, wenn die App Teil einer Gruppe von Apps (_se
 * Ausgehend von der Eingangsansicht verschiedene Bereiche der App aufsuchen.
 * Prüfen, ob Navigationsmechanismen, Menüeinträge und sich wiederholende Funktionen in der App im Vergleich zu anderen Apps der Gruppe konsistent benannt und gestaltet sind. 'Konsistent' bedeutet dabei nicht notwendiger Weise identisch, sondern so ähnlich wie praktisch möglich.
 
-=== 3. Bewertung
+=== 3. Hinweis
+Die Kosistente Bezeichung der Funktionen **innerhalb der App selbst** ist laut Anforderung des WCAG2ICT-Dokuments **nicht** Gegenstand der Prüfung -- vergleiche "Abgrenzung vom gleichen Prüfschritt im EN 301 549-basierten App-Prüfverfahren" unten.
+
+=== 4. Bewertung
 ==== Erfüllt:
 Funktionale Elemente der App sind innerhalb einer gleichen Gruppe von Apps konsistent bezeichnet.
 
