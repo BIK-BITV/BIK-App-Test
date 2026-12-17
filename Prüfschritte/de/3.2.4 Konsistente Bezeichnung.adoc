@@ -1,36 +1,37 @@
-= Prüfschritt 11.3.2.4 Konsistente Bezeichnung
+= Prüfschritt 3.2.4 Konsistente Bezeichnung
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Navigationsmechanismen und Funktionen, die innerhalb einer App wiederholt eingesetzt werden, sollen einheitlich bezeichnet sein.
+Navigationsmechanismen und Funktionen, die innerhalb einer Gruppe von App wiederholt eingesetzt werden, sollen einheitlich bezeichnet sein.
 
 == Warum wird das geprüft?
 
-Klare und durchgängig verwendete Bezeichnungen für die Navigation und sich wiederholende Funktionen erleichtern Benutzern das Verständnis der Inhalte und Funktionen der App. Gesuchtes wird leichter gefunden, Zusammenhänge sind einfacher zu erkennen.
+Klare und durchgängig verwendete Bezeichnungen für die Navigation und sich wiederholende Funktionen innerhalb einer Gruppe von Apps erleichtern Benutzern das Verständnis der Inhalte und Funktionen der App. Gesuchtes wird leichter gefunden, Zusammenhänge sind einfacher zu erkennen.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist immer anwendbar
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of software) ist. Im WCAG2ICT-Prüfverfahren der Prüfschritt sehr häufig nicht anwendbar, da die meisten Apps nicht als Teil einer Gruppe von Apps zu betrachten sind.
 
 === 2. Prüfung
 
-==== 2.1 Sind Navigation und sich wiederholende Funktionen einheitlich bezeichnet?
+==== 2.1 Sind Navigation und sich wiederholende Funktionen innerhalb einer Gruppe von Apps einheitlich bezeichnet?
 
 * Ausgehend von der Eingangsansicht verschiedene Bereiche der App aufsuchen.
-* Prüfen, ob Navigationsmechanismen, Menüeinträge und sich wiederholende Funktionen in verschiedenen Bereichen der App einheitlich benannt sind.
+* Prüfen, ob Navigationsmechanismen, Menüeinträge und sich wiederholende Funktionen in der App konsistent benannt und gestaltet, d.h., so wie in anderen Apps der Gruppe. 'Konsistent' bedeutet dabei nicht notwendiger Weise identisch, sondern so ähnlich wie praktisch möglich.
 
 === 3. Bewertung
-Wiederholt genutzte Elemente der App, etwa Navigationsmechanismen oder die Suche, sind innerhalb der gleichen Gruppe von Ansichten gleich bezeichnet.
+Funktionale Elemente der App sind innerhalb einer gleichen Gruppe von Apps konsistent bezeichnet.
 
 == Einordnung des Prüfschritts
 
-=== Abgrenzung vom gleichen Prüfschritt im WCAG2ICT-Prüfverfahren
+=== Abgrenzung vom gleichen Prüfschritt im EN 301 549-basierten App-Prüfverfahren
 
-* Während es in diesem Prüfschritt darum geht, ob bei den eingesetzten Navigationsmechanismen einer App durchgängig einheitliche Bezeichnungen verwendet werden, wird im entsprechenden Prüfschritt des WCAG2ICT Verfahrens gemäß dem https://www.w3.org/TR/wcag2ict-22/[aktualisierten WCAG2ICT-Dokument] in den Hinweisen zur https://www.w3.org/TR/wcag2ict-22/#consistent-identification[Anwendung der Anforderung _3.2.4 Consistent Identification_ auf Software] ein Vergleich zwischen den Navigationsmechanismen verschiedener Apps innerhalb einer Gruppe von Apps (set of software) vorgenommen. Damit ist im WCAG2ICT-Prüfverfahren der Prüfschritt sehr häufig nicht anwendbar, da die meisten Apps nicht als Teil einer Gruppe von Apps zu betrachten sind.
+* Während es in diesem Prüfschritt des WCAG2ICT Verfahrens gemäß dem https://www.w3.org/TR/wcag2ict-22/[aktualisierten WCAG2ICT-Dokument] in den Hinweisen zur https://www.w3.org/TR/wcag2ict-22/#consistent-identification[Anwendung der Anforderung _3.2.4 Consistent Identification_ auf Software] um den Vergleich zwischen den Navigationsmechanismen verschiedener Apps innerhalb einer Gruppe von Apps (set of software) geht, prüft die Umsetzung der gleichen Anforderung im App-Prüfverfahren nach EN 301 549, ob bei den eingesetzten Navigationsmechanismen **der App selbst** durchgängig einheitliche Bezeichnungen verwendet werden.
+
 
 === Einordnung des Prüfschritts nach WCAG 2.2
 
