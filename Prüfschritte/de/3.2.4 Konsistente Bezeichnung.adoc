@@ -24,6 +24,7 @@ Der Prüfschritt ist nur anwendbar, wenn die App Teil einer Gruppe von Apps (_se
 * Prüfen, ob Navigationsmechanismen, Menüeinträge und sich wiederholende Funktionen in der App im Vergleich zu anderen Apps der Gruppe konsistent benannt und gestaltet sind. 'Konsistent' bedeutet dabei nicht notwendiger Weise identisch, sondern so ähnlich wie praktisch möglich.
 
 === 3. Bewertung
+==== Erfüllt:
 Funktionale Elemente der App sind innerhalb einer gleichen Gruppe von Apps konsistent bezeichnet.
 
 == Einordnung des Prüfschritts
