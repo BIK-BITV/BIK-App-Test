@@ -4,39 +4,31 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Navigationsmechanismen sollen innerhalb einer Gruppe von Ansichten einer App einheitlich sein.
-
+Navigationsmechanismen sollen innerhalb einer Gruppe gleichartiger bzw. zusammengehöriger Apps einheitlich sein.
 
 ==  Warum wird das geprüft?
 
-Eine einheitlicher Aufbau der Navigation innerhalb einer App erleichtert das Verständnis der Naivgationsmechanismen,
-Gesuchtes wird leichter gefunden. Die Reihenfolge von Navigationselementen soll deshalb gleich sein. Dies schließt nicht aus, das funktionsbedingt auf einem Teil der Ansichten einer Gruppe Elemente hinzukommen oder nicht auftauchen.
-
-Beispiele: 
-
-* Eine Gruppe von Ansichten hat ein Navigationsmenü, dass sich über ein Menü-Icon aufrufen lässt
-* Eine Gruppe von Ansichten hat eine Fußleiste mit Schaltflächen, die verschieden Bereiche öffnen oder gemeinsame Funktionen aufrufen
-* Ein Prozess ist umgesetzt als Abfolge von Ansichten mit wiederholt eingesetzten "Zurück" und "Weiter" Schaltflächen
+Eine einheitliche Navigation innerhalb einer Gruppe gleichartiger bzw. zusammengehöriger Apps erleichtert das Verständnis der Naivgationsmechanismen,
+Gesuchtes wird leichter gefunden.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die App Gruppen gleich oder ähnlich gestalteter Ansichten mit Navigationsmechanismen hat.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist.
 
 === 2. Prüfung
 
-* Prüfen, ob Navigationsmechanismen und Menüeinträge der App in gleicher Reihenfolge angeordnet sind. 
+* Prüfen, ob Navigationsmechanismen und Menüeinträge der App denen anderer Apps in der Gruppe von Apps gleichen, also Elemente in gleicher Reihenfolge angeordnet sind. 
 * Das gegebenenfalls durch Unterschiede im Funktionsumfang bedingte Fehlen oder Hinzukommen von Navigationselementen ist dabei nicht als Fehler zu betrachten.
 
 === 3. Hinweise
-Der Text des WCAG2ICT Dokuments, auf dem dieser Prüfschritt beruht, weicht bei vom Text des Prüfsachritts 11.3.2.3 "Konsistente Navigation" in der EN 301 549 ab. Dort fokussiert die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software), was praktisch bedeutet, dass der Prüfschritt dort nur selten anwendbar ist.
+Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software). Der Prüfschritt sollte deswegen aber nicht als "nicht erfüllt" bewertet werden.
 
 === 4. Bewertung
 ==== Erfüllt
 
-*  Navigationsmechanismen und Menüeinträge der App sind für zusammengehörige Gruppen von Ansichten konsistent umgesetzt.
-* Die Reihenfolge von Navigationselementen innerhalb von Menüs, Funktionsleisten usw. ist innerhalb einer Gruppe von Ansichten immer die Gleiche.
+*  Navigationsmechanismen und Menüeinträge der App gleichen denen anderer Apps in der Gruppe.
 
 == Einordnung des Prüfschritts
 
