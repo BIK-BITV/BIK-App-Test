@@ -4,8 +4,9 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-App-Inhalte sollen sich an die nutzergewählte Ausrichtung von Ausgabegeräten anpassen.
-Sie sollten sowohl im Hochformat als auch im Querformat dargestellt werden und nutzbar sein, es sei denn, eine bestimmte Ausrichtung des Inhalts ist unerlässlich.
+App-Inhalte, die auf Geräten angezeigt werden, die sich in der üblichen Nutzung verschieden ausgerichtet werden, sollen sich an die nutzergewählte Ausrichtung von Ausgabegeräten anpassen. Sie sollten sowohl im Hochformat als auch im Querformat dargestellt werden und nutzbar sein, es sei denn, eine bestimmte Ausrichtung des Inhalts ist unerlässlich.
+
+Die Einschränkung, dass die Anforderung nur für Apps gilt, die üblicherweise auf Geräten angezeigt wird, die sich im Hoch- oder Querformat nutzen lassen betrifft z. B. Apps, die in fest installierten Geräten laufen deren Ausrichtung nicht anpassen lässt, etwa in Kiosks oder Ticket-Automaten. Für Apps die üblicherweise auf mobilen Geräten wie Smartphones oder Tablets genutzt werden, gilt die Anforderung, auch wo andockbare Tastaturen von Tablets ggf. eine Nutzung im Querformat nahelegen.
 
 Beispiele für Inhalte, bei denen die Ausrichtung unerlässlich sein können, sind:
 
