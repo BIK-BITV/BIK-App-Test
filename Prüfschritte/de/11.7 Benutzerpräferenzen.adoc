@@ -137,35 +137,6 @@ würde.
 
 == Einordnung des Prüfschritts
 
-=== Einordnung des Prüfschritts nach EN 301 549 V.3.2.1
-
-[.BLOCK_LANG_EN]
-
-==== 11.7 User preferences
-
-[.BLOCK_LANG_EN]
---
-Where software is not designed to be isolated from its platform, and provides
-a user interface, that user interface shall follow the values of the user
-preferences for platform settings for:
-units of measurement, colour, contrast, font type, font 
-size, and focus cursor except where they are overridden by the user.
-
-NOTE 1:
-Software that is isolated from its underlying platform has no access to user
-settings in the platform and thus cannot adhere to them.
-
-NOTE 2:
-For web content, the underlying platform is the user agent.
-
-NOTE 3:
-This does not preclude the software from having additional values for a
-setting as long as there is one mode where the application will follow the
-system settings even if more restricted.
---
-
-(Aus EN 301 549 V3.1.1 Abschnitt 11.7 "User preferences")
-
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
 [.BLOCK_LANG_EN]
