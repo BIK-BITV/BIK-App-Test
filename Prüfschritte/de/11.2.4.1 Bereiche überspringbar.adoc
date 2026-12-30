@@ -77,7 +77,7 @@ Eigenständige Bereiche sind zum Beispiel:
 *Nicht erfüllt:*
 
 * In der Software existieren klar abgegrenzte Bereiche wie z. B. Navigation
-  und Dokumentenbereich, diese Lassen sich jedoch nicht einzeln anspringen.
+  und Dokumentenbereich, diese lassen sich jedoch nicht einzeln anspringen.
 
 == Einordnung des Prüfschritts
 
