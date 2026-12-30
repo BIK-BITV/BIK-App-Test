@@ -20,7 +20,7 @@ oder auch durch gleichartige Überschriften gegliedert.
 Dank dieser Gliederung wissen Nutzende, was zusammengehört,
 können Ansichten leichter überblicken und gezielter auf Inhalte zugreifen.
 
-Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets if software" nicht "sets of pages" bzw, "sets of views" innwerhalb einer Aopp bezogen. 
+Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets of software", nicht "sets of pages" bzw. "sets of views" _innerhalb_ einer App, bezogen. 
 
 Nutzende, die diese visuelle Ordnung nicht nutzen können – zum Beispiel,
 weil sie blind sind – sind darauf angewiesen, dass die Struktur unabhängig von der Darstellung
