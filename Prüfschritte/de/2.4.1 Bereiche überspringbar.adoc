@@ -46,19 +46,9 @@ Der Prüfschritt ist anwendbar, die App teil einer Gruppe von Apps (set of softw
 * Die Mobile Accessibility Task Force schlägt vor, die Anforderung niocht auf Grupen von Apps, sondern bereiche innerhalb der App zu beziehen. Siehe das Issue https://github.com/w3c/matf/issues/11[Definition of "set of Web pages / set of software programs" in mobile application context #11]
 
 === 4. Bewertung
-
 ==== Erfüllt
 
-* Alle Bereiche der Seite können über  Sprunglinks, HTML5
-  Elemente für Regionen und/oder WAI ARIA document landmarks oder sinnvolle Bereichsüberschriften erreicht und
-  übersprungen werden
-
-==== Teilweise erfüllt oder schlechter
-* Die Nutzung der  Bereichsauszeichnung ist falsch oder irreführend
-* Sprunglinks werden nicht bei Fokuserhalt eingeblendet
-* Bereichsüberschriften oder Sprunglinks sind mittels `display:none` versteckt
-* Mehrere wichtige, mit ``nav`` oder ``role="navigation"`` ausgezeichnete Navigationsbereiche sind nicht durch ``aria-label``
-  oder ``aria-labelledby``-Attribut ausgezeichnet und damit nicht voneinander unterscheidbar
+*  Bereiche der App, die de Bereichen anderer Apps in der Gruppe entsprechen, lassen sich mit dem Screenreader in gleicher weise überspringen, etw über die Bereichnavigation oder die Überschriftennnavigation.
 
 == Einordnung des Prüfschritts
 
