@@ -38,7 +38,7 @@ Der Prüfschritt ist anwendbar, die App teil einer Gruppe von Apps (set of softw
 
 . Prüfen, ob Bereiche der App denen anderer Apps in der Gruppe von Apps gleichen, also Bereiche in gleicher Reihenfolge angeordnet sind.
 . Ist das der Fall, Screenreader aktivieren.
-. Mittels Bereichsnavigation oder Überschriften-Navigation des Screenreaders prüfen, ob sich Bereiche auf gleiche Weise überspringen lassen.
+. Mittels Bereichsnavigation oder Überschriften-Navigation des Screenreaders prüfen, ob sich Bereiche auf gleiche Weise überspringen lassen wie in anderen Apps der Gruppe.
 
 === 3. Hinweise
 
