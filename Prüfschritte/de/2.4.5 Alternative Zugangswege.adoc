@@ -1,22 +1,18 @@
-= Prüfschritt 9.2.4.5 Alternative Zugangswege
+= Prüfschritt 2.4.5 Alternative Zugangswege
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Es gibt mindestens zwei unterschiedliche Zugangswege, um zu den Inhalten des
-Angebotes zu gelangen.
+Wenn die App Teil einer Grupe von Apps ist (https://www.w3.org/TR/wcag2ict/#set-of-software-programs[set of software programs]), sollte sie aud mindestens zwei vrscheidenen Wegen aufrufbar sein. Hierzu können auch Mechanismen der zugrunde liegenden Plattform dienen, etwa Dateiverzeichnisse oder Suchfunktionen auif Plattform-Ebene.
 
 == Warum wird das geprüft?
 
-Benutzer bevorzugen verschiedene Zugangswege, um zu Inhalten zu gelangen.
-Manche orientieren sich an hierarchischen Navigationsmenüs, andere nutzen ein
-Inhaltsverzeichnis (Sitemap), noch andere ziehen eine Suchfunktion vor.
-Gerade sehbehinderte Benutzer kommen oft schneller über eine Suche zu den
-gewünschten Inhalten.
+Apps in einer Gruppe sollten individuell erreichbar sein. Benutzer bevorzugen verschiedene Zugangswege, um zu Inhalten zu gelangen.
+Manche orientieren sich an Datei-Verzeichnissen (die hier der Sitemap einer Website entspechen), noch andere ziehen eine Suchfunktion vor.
+Gerade sehbehinderte Benutzer kommen oft schneller über eine Suche zu den gewünschten Inhalten.
 
-Deshalb sollte das Angebot verschiedene Zugangswege zu den Inhalten
-bereitstellen.
+Deshalb sollte die App über verschiedene Zugangswege zu den Inhalten bereitstellen.
 
 == Wie wird geprüft?
 
