@@ -12,9 +12,8 @@ Dies schließt nicht aus, dass es abhängig von Funktionsumfang der App Abweichu
 
 Wenn eine App, die Teil einer Gruppe zusammengehöriger Apps ist, 
 in welcher bestimmte Bereiche (etwa Navigation) wiederholt auf gleiche  Weise einsetzt werden, 
-soll diese Bereiche auf gleiche Weise übersprungen werden können, 
-so dass Nutzende Erfahrungen aus der Nutzung einer App der Gruppe 
-auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
+sollen diese Bereiche von Menschen, die auf die programmatische Ausgabe zugreifen, etwa Screenreader-Nutzende, auf gleiche Weise übersprungen werden können, 
+so dass die Erfahrungen aus der Nutzung einer App der Gruppe  auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
 
 Visuell werden Apps häufig mit Mitteln wiederkehrende Kopf- oder Fußbereiche mit Navigation, 
 durch gleichartige Überschriften, oder auchanders visuell voneinander unterschiedene Bereiche gegliedert.
