@@ -43,7 +43,7 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of 
 === 3. Hinweise
 
 * Die Anforderung 2.4.1 der WCAG2ICT-Dokuments weist in https://www.w3.org/TR/wcag2ict/#h-note-105[NOTE 3] darauf hin, dass die gleichartige Bereichsgliederung wiederholter Bereich _innerhalb_ der App zwar normativ nicht verlangt ist, aber als "best practice" gilt. 
-* Die Mobile Accessibility Task Force schlägt vor, die Anforderung niocht auf Grupen von Apps, sondern bereiche innerhalb der App zu beziehen. Siehe das Issue https://github.com/w3c/matf/issues/11[Definition of "set of Web pages / set of software programs" in mobile application context #11]
+* Die Mobile Accessibility Task Force schlägt vor, die Anforderung nicht auf Gruppen von Apps, sondern Bereiche innerhalb der App zu beziehen. Siehe das Issue https://github.com/w3c/matf/issues/11[Definition of "set of Web pages / set of software programs" in mobile application context #11]
 
 === 4. Bewertung
 ==== Erfüllt
