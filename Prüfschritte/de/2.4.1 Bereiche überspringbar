@@ -1,4 +1,4 @@
-= Prüfschritt 9.2.4.1 Bereiche überspringbar
+= Prüfschritt 2.4.1 Bereiche überspringbar
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
@@ -6,42 +6,24 @@ include::include/attributes.adoc[]
 
 Verschiedene Inhaltsbereiche wie Navigation, Suche oder Seiteninhalt können
 von Nutzenden assistiver Technologien übersprungen werden.
-Der Seitenaufbau soll für diese Nutzenden unabhängig von der Darstellung deutlich werden.
+Der Aufbau der Ansicht soll für diese Nutzenden unabhängig von der Darstellung deutlich werden.
 Mindestens eine der folgenden Voraussetzungen soll erfüllt sein:
 
-* Es sind Sprunglinks vorhanden, zumindest ein Sprunglink zum Inhalt.
-* HTML5 Elemente zur Bereichsauszeichnung (``header`` , ``nav``, ``main``, ``aside``,
-  ``footer``) oder die diesen Elementen entsprechenden WAI-ARIA _document landmarks_ erschließen den Seitenaufbau sinnvoll.
-* Es werden sinnvolle Bereichsüberschriften (HTML-Strukturelemente `h1` bis
-  ``h6``) für "Navigation", Inhalt" o.ä. eingesetzt. Diese Technik wird mittlerweise selten genutzt, seit es in HTML Elemente für die Bereichsauszeichnung gibt. Inhaltlich orientierte Überschriften werden in der Regel nicht als Bereichsüberschriften gewertet.
-
-iframes sollten den Bereich im ``title``-Attribut benennen.
+* Wenn die Ansicht klar unterschiedene Bereiche hat, sind diese über die Bereichsnavigation erreichbar
+* Es werden Bereichsüberschriften eingesetzt, die über die Überschriftennavigation erreichbar sind
 
 == Warum wird das geprüft?
 
-Visuell werden Webseiten mit Mitteln wie Überschriften, Spalten oder Kästen
-strukturiert.
-Dank dieser Strukturierung weiß der Benutzer, was zusammengehört,
-kann das Angebot der Webseite leicht überblicken und gezielt auf die Inhalte
-zugreifen, die ihn interessieren.
+Visuell werden Ansichten häufig mit Mitteln wie abgesetzte Kopf- oder Fußbereiche mit Navgation, 
+durch Überschriften, Formulare oder auch durch anders visuell voneinander unterscheidene Bereiche gegliedert.
+Dank dieser Gleiderung wissen Nutzende, was zusammengehört,
+können die Ansicht leichter überblicken und gezielter auf Inhalte zugreifen.
 
-Benutzer, die diese visuelle Ordnung nicht nutzen können – zum Beispiel,
+Nutzende, die diese visuelle Ordnung nicht nutzen können – zum Beispiel,
 weil sie blind sind – sind darauf angewiesen, dass die Struktur unabhängig von der Darstellung
 auf dem Bildschirm für Hilfsmittel wie Screenreader zugänglich und nutzbar ist.
-Die Verwendung von Sprunglinks, HTML5 Elementen zur Auszeichnung von Bereichen, oder Bereichsüberschriften ist dafür eine wesentliche
-Voraussetzung.
-
-Bei iframes hilft ein sinnvoller Titel Screenreader-Nutzenden bei die Orientierung. 
-Gängige Screenreader werten das ``title``- und das in der
-Programmierung gebräuchliche ``name``-Attribut aus. 
-Dabei wird das ``title``-Attribut vorrangig ausgegeben.
-
-So können Nutzende die Bereichsüberschriften, Sprunglinks, HTML5-Elemente für
-Regionen bzw. WAI-ARIA document landmarks anwenden:
-
-* Konstante Bereiche am Seitenbeginn, etwa Navigation oder Seitenkopf,
-  überspringen, um direkt zum Inhalt zu gelangen
-* Zwischen Bereichen hin- und her wechseln
+Die programmatische Auszeichnung von Bereichen bzw. Bereichsüberschriften sind dafür ein geeignetes Mittel.
+Screenreader-Nutzende könenn dann mittels ihrer Bereichsnavigation oder Überschriften-Naivgation schneller zwischen Bereichen wechseln.
 
 == Wie wird geprüft?
 
