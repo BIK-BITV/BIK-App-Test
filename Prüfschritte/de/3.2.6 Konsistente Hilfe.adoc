@@ -75,6 +75,6 @@ Wenn die Reihenfolge in der programmatischen Ausgabe konsistent ist, diese aber 
 * https://www.w3.org/TR/WCAG22/#consistent-help[3.2.6 Consistent Help (A)]
 
 === Einordnung des Prüfschritts nach WCAG2ICT
-Anforderung 3.2.6 Consistent help in https://www.w3.org/TR/wcag2ict/#consistent-help[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
+Anforderung 3.2.6 Consistent Help in https://www.w3.org/TR/wcag2ict/#consistent-help[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
 
 
