@@ -20,13 +20,13 @@ oder auch durch gleichartige Überschriften gegliedert.
 Dank dieser Gliederung wissen Nutzende, was zusammengehört,
 können Ansichten leichter überblicken und gezielter auf Inhalte zugreifen.
 
-Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets of software", nicht "sets of pages" bzw. "sets of views" _innerhalb_ einer App, bezogen. 
-
 Nutzende, die diese visuelle Ordnung nicht nutzen können – zum Beispiel,
 weil sie blind sind – sind darauf angewiesen, dass die Struktur unabhängig von der Darstellung
 auf dem Bildschirm für Hilfsmittel wie Screenreader zugänglich und nutzbar ist.
 Die programmatische Auszeichnung von Bereichen bzw. Bereichsüberschriften sind dafür ein geeignetes Mittel.
-Screenreader-Nutzende könenn dann mittels ihrer Bereichsnavigation oder Überschriften-Naivgation schneller zwischen Bereichen wechseln.
+Screenreader-Nutzende könenn dann mittels ihrer Bereichsnavigation oder Überschriften-Navigation schneller zwischen Bereichen wechseln.
+
+Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets of software", nicht "sets of pages" bzw. "sets of views" _innerhalb_ einer App, bezogen. Siehe auch 3. Hinweise weiter unten.
 
 == Wie wird geprüft?
 
@@ -42,7 +42,7 @@ Der Prüfschritt ist anwendbar, die App teil einer Gruppe von Apps (set of softw
 
 === 3. Hinweise
 
-* Die Anforderung 2.4.1 der WCAG2ICT-Dokuments weist in https://www.w3.org/TR/wcag2ict/#h-note-105[NOTE 3] darauf hin, dass die gleichartige Bereichsgleiderung wiederholter Bereich innerhalb der App zwar normativ nicht verlang ist, aber als "best practice" gilt. 
+* Die Anforderung 2.4.1 der WCAG2ICT-Dokuments weist in https://www.w3.org/TR/wcag2ict/#h-note-105[NOTE 3] darauf hin, dass die gleichartige Bereichsgliederung wiederholter Bereich innerhalb der App zwar normativ nicht verlangt ist, aber als "best practice" gilt. 
 * Die Mobile Accessibility Task Force schlägt vor, die Anforderung niocht auf Grupen von Apps, sondern bereiche innerhalb der App zu beziehen. Siehe das Issue https://github.com/w3c/matf/issues/11[Definition of "set of Web pages / set of software programs" in mobile application context #11]
 
 === 4. Bewertung
