@@ -38,6 +38,7 @@ Zum Beispiel: Inhalte, die auf allen Seiten vorhanden sind und vor dem Hilfe-Mec
 * Die Anforderung bezieht sich auf eine Gruppe von Apps (set of software programs) nicht auf iine "Gruppe von Ansichten" der App.
 * Es geht um die relative Reihenfolge bezogen auf ein bestimmtes Layout (z. B. bei bestimmten Zoomstufen oder Browserfenster-Breite). Es ist nicht als Fehler zu bewerten, wenn der Hilfe-Mechanismus in verschiedenen responsiven Layouts an unterschiedlichen Stellen zu finden ist.
 * Gemeint sind hier nicht kontextbezogene Hilfen wie etwa Rechtschreibprüfung und Anleitungstext in einem Formular. 
+Die konsistente Position von Hilfemechnismen _innerhalb_ der App selbst ist laut Anforderung des WCAG2ICT-Dokuments nicht Gegenstand der Prüfung.
 
 
 === 4. Bewertung
