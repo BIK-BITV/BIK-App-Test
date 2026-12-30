@@ -15,10 +15,10 @@ in welcher bestimmte Bereiche (etwa Navigation) wiederholt auf gleiche  Weise ei
 sollen diese Bereiche von Menschen, die auf die programmatische Ausgabe zugreifen, etwa Screenreader-Nutzende, auf gleiche Weise übersprungen werden können, 
 so dass die Erfahrungen aus der Nutzung einer App der Gruppe  auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
 
-Visuell werden Apps häufig mit Mitteln wiederkehrende Kopf- oder Fußbereiche mit Navigation, 
-durch gleichartige Überschriften, oder auchanders visuell voneinander unterschiedene Bereiche gegliedert.
+Visuell werden Apps häufig über wiederkehrende Kopf- oder Fußbereiche mit Navigation, 
+oder auch durch gleichartige Überschriften gegliedert.
 Dank dieser Gliederung wissen Nutzende, was zusammengehört,
-können die Ansicht leichter überblicken und gezielter auf Inhalte zugreifen.
+können Ansichten leichter überblicken und gezielter auf Inhalte zugreifen.
 
 Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets if software" nicht "sets of pages" bzw, "sets of views" innwerhalb einer Aopp bezogen. 
 
