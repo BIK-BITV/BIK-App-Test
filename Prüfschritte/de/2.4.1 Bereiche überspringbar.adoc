@@ -96,4 +96,4 @@ endif::env_embedded[]
   2.4.1 Bypass Blocks (Level A)]
 
 ==== WCAG2ICT Dokument
-https://www.w3.org/TR/wcag2ict/[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
+Anforderung 2.4.1 Bypass Blocks in https://www.w3.org/TR/wcag2ict/#bypass-blocks[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
