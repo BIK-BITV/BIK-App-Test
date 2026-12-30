@@ -26,7 +26,7 @@ Prüfen, ob die App individuell auf mindestens zwei verschiedenen Wegen aufrufba
 
 === 3. Hinweis
 
-Sind die Apps miteinander verbunden, d.h. eine App ist von einer anderen App der Gruppen von Apps direkt aufrufbar, soll duie Navigation von einer App zur anderen innerhalb der Gruppe konsistent umgesetzt sein. Vergl. die https://www.w3.org/TR/wcag2ict/#set-of-software-programs[Definition von set of software programs].
+Sind die Apps miteinander verbunden, d.h. eine App ist von einer anderen App der Gruppen von Apps direkt aufrufbar, soll die Navigation von einer App zur anderen innerhalb der Gruppe konsistent umgesetzt sein. Vergl. die https://www.w3.org/TR/wcag2ict/#set-of-software-programs[Definition von set of software programs].
 
 === 4. Bewertung
 ==== Erfüllt
