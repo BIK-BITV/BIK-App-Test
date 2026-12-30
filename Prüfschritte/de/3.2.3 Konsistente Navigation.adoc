@@ -21,11 +21,11 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist.
 
 * Prüfen, ob Navigationsmechanismen und Menüeinträge der App denen anderer Apps in der Gruppe von Apps gleichen.
 * Ist das der Fall, Screenreader aktivieren.
-* Prüfen. ob gleichartige Navigationselemente in gleicher Reihenfolge angeordnet sind wie in anderen Apps der Gruppe. 
-* Das gegebenenfalls durch Unterschiede im Funktionsumfang bedingte Fehlen oder Hinzukommen von Navigationselementen ist dabei nicht als Fehler zu betrachten.
+* Prüfen, ob gleichartige Navigationselemente in gleicher Reihenfolge angeordnet sind wie in anderen Apps der Gruppe. 
 
 === 3. Hinweise
-Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software).
+* Das gegebenenfalls durch Unterschiede im Funktionsumfang bedingte Fehlen oder Hinzukommen von Navigationselementen ist dabei nicht als Fehler zu betrachten.
+* Der normative Text beschränkt die Prüfung auf den Vergleich mit den Navigationsmechanismen anderer Apps in einer Gruppe von Apps (set of software).
 
 === 4. Bewertung
 ==== Erfüllt
