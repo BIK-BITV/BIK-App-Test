@@ -17,12 +17,9 @@ Unter Hilfe-Mechanismen sind zu verstehen:
 
 == Warum wird das geprüft
 
-Ist ein Hilfemechanismus zur Erfüllung einer Aufgabe vorhanden, sollen Nutzende diesen auch finden können. Dies ist einfacher, wenn die Hilfe seitenübergreifend an einer einheitlichen Stelle positioniert ist. 
-Befindet sich beispielsweise ein Link in der Kopfzeile, ist dieser leichter zu finden, wenn er auch auf den anderen Seiten in der Kopfzeile positioniert ist.
+Ist ein Hilfemechanismus zur Erfüllung einer Aufgabe vorhanden, sollen Nutzende diesen auch finden können. Wenn eine App, die Teil einer Gruppe zusammengehöriger Apps ist, die gleiche Hilfemechanismen nutzt, sollten diese gleich positioniert sein, so dass die Erfahrungen aus der Nutzung einer App der Gruppe auch auf die Nutzung einer anderen App der Gruppe übertragen können. Befindet sich beispielsweise ein Hilfe-Menüeintrag im Hauptmenü an letzter Stelle, ist es hilfreich, wenn dies auch die Position in den Hauptmenüs der anderen Apps einer Gruppe ist. 
 
-Diese Anforderung hilft Nutzenden mit kognitiven Einschränkungen. Sie können sich besser auf die zu bewältigende Aufgabe konzentrieren und werden die Aufgabe erfolgreicher bewerkstelligen können, 
-wenn sie nicht lange nach Möglichkeiten der Unterstützung suchen müssen. Die Anforderung verlangt nicht, dass eine Hilfe grundsätzlich angeboten wird, aber wenn sie vorhanden ist, dann muss sie konsistent 
-positioniert sein.
+Die Anforderung hilft Nutzenden mit kognitiven Einschränkungen. Sie können sich besser auf die zu bewältigende Aufgabe konzentrieren und werden die Aufgabe erfolgreicher bewerkstelligen können, wenn sie nicht lange nach Möglichkeiten der Unterstützung suchen müssen. Die Anforderung verlangt nicht, dass eine Hilfe grundsätzlich angeboten wird, aber in einer Gruppe von Apps wiederholt vorhanden ist, dann soll sie konsistent positioniert sein.
 
 == Wie wird geprüft
 
