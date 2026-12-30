@@ -13,7 +13,7 @@ Dies schließt nicht aus, dass es abhängig von Funktionsumfang der App Abweichu
 Wenn eine App, die Teil einer Gruppe zusammengehöriger Apps ist, 
 in welcher bestimmte Bereiche (etwa Navigation) wiederholt auf gleiche  Weise einsetzt werden, 
 sollen diese Bereiche von Menschen, die auf die programmatische Ausgabe zugreifen, etwa Screenreader-Nutzende, auf gleiche Weise übersprungen werden können, 
-so dass die Erfahrungen aus der Nutzung einer App der Gruppe  auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
+so dass die Erfahrungen aus der Nutzung einer App der Gruppe auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
 
 Visuell werden Apps häufig über wiederkehrende Kopf- oder Fußbereiche mit Navigation, 
 oder auch durch gleichartige Überschriften gegliedert.
@@ -26,13 +26,13 @@ auf dem Bildschirm für Hilfsmittel wie Screenreader zugänglich und nutzbar ist
 Die programmatische Auszeichnung von Bereichen bzw. Bereichsüberschriften sind dafür ein geeignetes Mittel.
 Screenreader-Nutzende könenn dann mittels ihrer Bereichsnavigation oder Überschriften-Navigation schneller zwischen Bereichen wechseln.
 
-Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets of software", nicht "sets of pages" bzw. "sets of views" _innerhalb_ einer App, bezogen. Siehe auch 3. Hinweise weiter unten.
+Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets of software programs", nicht "sets of pages" bzw. "sets of views" _innerhalb_ einer App, bezogen. Siehe auch 3. Hinweise weiter unten.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of software) ist und in dieser Gruppe von Apps bestimmte Strukturen (z.B. eine Navigation am Anfang oder am Ende der Ansichten) wiederholt eingesetzt werden. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind, ist dieser Prüfschritt meist nicht anwendbar.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of software programs) ist und in dieser Gruppe von Apps bestimmte Strukturen (z.B. eine Navigation am Anfang oder am Ende der Ansichten) wiederholt eingesetzt werden. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind, ist dieser Prüfschritt meist nicht anwendbar.
 
 === 2. Prüfung
 
