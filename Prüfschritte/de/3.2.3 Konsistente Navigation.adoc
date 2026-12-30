@@ -15,7 +15,7 @@ Gesuchtes wird leichter gefunden.
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps ist. Im WCAG2ICT-Prüfverfahren ist der Prüfschritt deshalb sehr häufig nicht anwendbar, da die meisten Apps nicht als Teil einer Gruppe von Apps zu betrachten sind.
 
 === 2. Prüfung
 
