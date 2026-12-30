@@ -32,7 +32,7 @@ Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf 
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of software) ist und in dieser Gruppe von Apps bestimmte Strukturen (z.B. eine Navigation am Anfang oder am Ende der Ansichten) wiederholt eingesetzt werden. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind ist dieser Prüfschritt meist nicht anwendbar.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of software) ist und in dieser Gruppe von Apps bestimmte Strukturen (z.B. eine Navigation am Anfang oder am Ende der Ansichten) wiederholt eingesetzt werden. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind, ist dieser Prüfschritt meist nicht anwendbar.
 
 === 2. Prüfung
 
