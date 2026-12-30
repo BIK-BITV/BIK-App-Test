@@ -10,8 +10,8 @@ Dies schließt nicht aus, dass es abhängig von Funktionsumfang der App Abweichu
 
 == Warum wird das geprüft?
 
-Wenn eine App die Teil einer Gruppe zusammengehöriger Apps ist, 
-die bestimmte Bereiche (etwa Navigation) wiederholt einsetzen, 
+Wenn eine App, die Teil einer Gruppe zusammengehöriger Apps ist, 
+in welcher bestimmte Bereiche (etwa Navigation) wiederholt auf gleiche  Weise einsetzt werden, 
 soll diese Bereiche auf gleiche Weise übersprungen werden können, 
 so dass Nutzende Erfahrungen aus der Nutzung einer App der Gruppe 
 auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
