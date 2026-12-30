@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Navigationsmechanismen und Funktionen, die innerhalb einer Gruppe von Apps (_set of software_) wiederholt eingesetzt werden, sollen einheitlich bezeichnet sein.
+Navigationsmechanismen und Funktionen, die innerhalb einer Gruppe von Apps (https://www.w3.org/TR/wcag2ict/#set-of-software-programs[set of software programs]) wiederholt eingesetzt werden, sollen einheitlich bezeichnet sein.
 
 == Warum wird das geprüft?
 
