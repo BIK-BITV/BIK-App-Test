@@ -18,7 +18,7 @@ Deshalb sollte die App über verschiedene Zugangswege zu den Inhalten bereitstel
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of software programs) ist. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind, ist dieser Prüfschritt meist nicht anwendbar.
+Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (https://www.w3.org/TR/wcag2ict/#set-of-software-programs[set of software programs]) ist. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind, ist dieser Prüfschritt meist nicht anwendbar.
 
 === 2. Prüfung
 
