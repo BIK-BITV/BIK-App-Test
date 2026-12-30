@@ -6,7 +6,7 @@ include::include/attributes.adoc[]
 
 Wenn die App Teil einer Gruppe von Apps (set of software) ist, lassen sich Bereiche (z.B. Navigation, Hauptinhalt, Formulare oder Fußbereich) von Nutzenden assistiver Technologien auf gleiche Weise überspringen wie in anderen Apps der Gruppe. 
 
-Dies schließt nicht aus, dass es abhängig von Funktionsumfang der App Abweichungen bezüglich der Anzahl oder Funktion von Bereichen gibt.
+Dies schließt nicht aus, dass es abhängig von Funktionsumfang der App Abweichungen bezüglich der Anzahl oder Funktion von Bereichen verglichen mit anderen Apps der Gruppe gibt.
 
 == Warum wird das geprüft?
 
