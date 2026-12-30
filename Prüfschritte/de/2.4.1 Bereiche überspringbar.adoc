@@ -36,7 +36,7 @@ Der Prüfschritt ist anwendbar, die App teil einer Gruppe von Apps (set of softw
 
 === 2. Prüfung
 
-. Prüfen of Bereiche der App auf ähnliche Weise visuell strukturiert sind wie in den anderen Apps der Gruppe, sich also Strukturen wiederholen.
+. Prüfen, ob Bereiche der App denen anderer Apps in der Gruppe von Apps gleichen, also Bereiche in gleicher Reihenfolge angeordnet sind.
 . Ist das der Fall, Screenreader aktivieren.
 . Mittels Bereichsnavigation oder die Überschriften-Navigation des Screenreaders prüfen, ob sich Bereiche überspringen lassen.
 
