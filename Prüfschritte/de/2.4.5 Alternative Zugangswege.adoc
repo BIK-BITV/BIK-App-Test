@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn die App Teil einer Gruppe von Apps ist (https://www.w3.org/TR/wcag2ict/#set-of-software-programs[set of software programs]), sollte sie aud mindestens zwei vrscheidenen Wegen aufrufbar sein. Hierzu können auch Mechanismen der zugrunde liegenden Plattform dienen, etwa Dateiverzeichnisse oder Suchfunktionen auif Plattform-Ebene.
+Wenn die App Teil einer Gruppe von Apps ist (https://www.w3.org/TR/wcag2ict/#set-of-software-programs[set of software programs]), sollte sie auf mindestens zwei unterschiedlichen Wegen aufrufbar sein. Hierzu können auch Mechanismen der zugrunde liegenden Plattform dienen, etwa Dateiverzeichnisse oder Suchfunktionen auf Plattform-Ebene.
 
 == Warum wird das geprüft?
 
