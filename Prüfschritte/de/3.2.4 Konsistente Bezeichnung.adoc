@@ -18,8 +18,7 @@ Der Prüfschritt ist nur anwendbar, wenn die App Teil einer Gruppe von Apps (_se
 
 === 2. Prüfung
 
-==== 2.1 Sind Navigation und sich wiederholende Funktionen innerhalb einer Gruppe von Apps einheitlich bezeichnet?
-
+* Sind Navigation und sich wiederholende Funktionen innerhalb einer Gruppe von Apps einheitlich bezeichnet?
 * Ausgehend von der Eingangsansicht verschiedene Bereiche der App aufsuchen.
 * Prüfen, ob Navigationsmechanismen, Menüeinträge und sich wiederholende Funktionen in der App im Vergleich zu anderen Apps der Gruppe konsistent benannt und gestaltet sind. 'Konsistent' bedeutet dabei nicht notwendiger Weise identisch, sondern so ähnlich wie praktisch möglich.
 
