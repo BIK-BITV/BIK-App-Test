@@ -29,24 +29,22 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (set of 
 
 === 2. Prüfung
 
-. Prüfen, ob das Webangebot innerhalb einer Gruppe von Seiten wiederholt einen Hilfemechanismus anbietet.
-. Prüfen, ob der Hilfemechanismus an der gleichen Position bezogen auf andere sich ebenfalls wiederholende Seiteninhalte (z.B. Einträge in einer Navigation) platziert ist.
+. Prüfen, ob die Positionierung bzw. Reihenfolge Hilfemechanismen der App (z.B. Kontaktangaben, Links oder Menüeinträge zu Chats, FAQs oder Kontaktformularen) denen anderer Apps in der Gruppe von Apps gleichen.
 
 === 3. Hinweise
 
 * Bei der Prüfung dieser Anforderung ist der Hilfe-Mechanismus relativ zum übrigen Inhalt zu betrachten, das bedeutet, relativ zu anderem Inhalt, der ebenfalls auf jeder Seite wiederholt wird.  
 Zum Beispiel: Inhalte, die auf allen Seiten vorhanden sind und vor dem Hilfe-Mechanismus stehen, sollen auch auf der zu testenden Seite vor dem Hilfe-Mechanismus stehen.
-* Eine "Gruppe von Seiten" im Sinne dieses Prüfschritts kann auch ein Teil eines Webauftritts sein. Eine "Gruppe von Seiten" ist häufig durch einen gemeinsamen Zweck gekennzeichnet, beispielsweise ein Bewerbungsportal einer Organisation oder ein bestimmter Prozess, der durchlaufen werden muss, um eine Aufgabe zu erfüllen.
-* Der Prüfschritt ist auch erfüllt, wenn sich der Hilfemechanismus auf manchen Seiten in einem Aufklappelement (disclosure) befindet.
+* Die Anforderung bezieht sich auf eine Gruppe von Apps (set of software programs) nicht auf iine "Gruppe von Ansichten" der App.
 * Es geht um die relative Reihenfolge bezogen auf ein bestimmtes Layout (z. B. bei bestimmten Zoomstufen oder Browserfenster-Breite). Es ist nicht als Fehler zu bewerten, wenn der Hilfe-Mechanismus in verschiedenen responsiven Layouts an unterschiedlichen Stellen zu finden ist.
-Gemeint sind hier nicht kontextbezogene Hilfen wie etwa Rechtschreibprüfung und Anleitungstext in einem Formular. 
+* Gemeint sind hier nicht kontextbezogene Hilfen wie etwa Rechtschreibprüfung und Anleitungstext in einem Formular. 
 
 
 === 4. Bewertung
 
 ==== Nicht erfüllt
 
-Der Hilfemechanismus ist innerhalb einer Gruppe von Seiten an unterschiedlichen Stellen positioniert.
+* Der Hilfemechanismus ist innerhalb einer Gruppe von Apps unterschiedlich positioniert oder die relative Reihenfolge weicht ab.
 
 == Einordnung des Prüfschritts
 
@@ -54,17 +52,18 @@ Der Hilfemechanismus ist innerhalb einer Gruppe von Seiten an unterschiedlichen 
 
 ==== Abgrenzung zu 9.3.2.3 "Konsistente Navigation"
 
-Im verwandten Prüfschritt 9.3.2.3 Konsistente Navigation wird geprüft, ob die Reihenfolge von Elementen der Navigation konsistent ist, und erfasst damit bereits Fälle, in denen ein Hilfe-Mechanismus etwa als Link innerhalb 
-einer Navigation angeboten wird. Zusätzlich erfasst sind in diesem Prüfschritt Fälle, in denen der Hilfe-Mechanismus außerhalb einer Navigation untergebracht ist, etwa als im Fußbereich genannte 
-Kontakt-Information oder als Element zum Aufruf eines Chat-Fensters. Ist die Position eines Hilfe-Links nicht konsistent, wären sowohl 
-Prüfschritt 9.3.2.3 "Konsistente Navigation" als auch dieser Prüfschritt nicht erfüllt.
+Im verwandten Prüfschritt 3.2.3 Konsistente Navigation wird geprüft, ob in der App verglichen mit anderen Apps in der Gruppe von Apps 
+die Reihenfolge von Elementen der Navigation konsistent ist, und erfasst damit bereits Fälle, 
+in denen ein Hilfe-Mechanismus etwa als Link innerhalb einer Navigation angeboten wird. 
+Zusätzlich erfasst sind in diesem Prüfschritt Fälle, in denen der Hilfe-Mechanismus außerhalb einer Navigation untergebracht ist, 
+etwa als im Fußbereich genannte Kontakt-Information oder als Element zum Aufruf eines Chat-Fensters. 
+Ist die Position eines Hilfe-Links innerhalb einer Gruppe von Apps nicht konsistent, 
+wären sowohl Prüfschritt 9.3.2.3 "Konsistente Navigation" als auch dieser Prüfschritt nicht erfüllt.
 
-==== Abgrenzung zu 9.1.3.2 "Sinnvolle Reihenfolge" und 9.2.4.3 Schlüssige Reihenfolge bei Tastaturbedienung
+==== Abgrenzung zu 1.3.2 "Sinnvolle Reihenfolge" und 2.4.3 Schlüssige Reihenfolge bei Tastaturbedienung
 
-Für die Prüfung dieser Anforderung wird die linearisierte Reihenfolge (d. h. die Reihenfolge im DOM) betrachtet. Idealerweise sollte sie mit der visuellen Reihenfolge übereinstimmen und in den 
-meisten Fällen wird dies auch der Fall sein. 
-Wenn die Reihenfolge im Quelltext konsistent ist, diese aber nicht mit der visuellen Reihenfolge übereinstimmt, dann sollte dies separat bei 9.1.3.2 Sinnvolle Reihenfolge und 9.2.4.3 Schlüssige Reihenfolge 
-bei Tastaturbedienung bewertet werden.
+Für die Prüfung dieser Anforderung wird die linearisierte Reihenfolge (d. h. die Reihenfolge im DOM) betrachtet. Idealerweise sollte sie mit der visuellen Reihenfolge übereinstimmen und in den meisten Fällen wird dies auch der Fall sein. 
+Wenn die Reihenfolge in der programmatischen Ausgabe konsistent ist, diese aber nicht mit der visuellen Reihenfolge übereinstimmt, dann sollte dies separat bei 1.3.2 Sinnvolle Reihenfolge und 2.4.3 Schlüssige Reihenfolge bei Tastaturbedienung bewertet werden.
 
 === Einordnung des Prüfschritts nach WCAG 2.2
 
@@ -75,8 +74,4 @@ bei Tastaturbedienung bewertet werden.
 
 * https://www.w3.org/TR/WCAG22/#consistent-help[3.2.6 Consistent Help (A)]
 
-==== Techniques
 
-===== Sufficient Techniques
-
-* https://www.w3.org/WAI/WCAG22/Techniques/general/G220[G220: Provide a contact-us link in a consistent location]
