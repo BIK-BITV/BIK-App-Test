@@ -95,5 +95,5 @@ endif::env_embedded[]
 * https://www.w3.org/WAI/WCAG21/quickref/#bypass-blocks[
   2.4.1 Bypass Blocks (Level A)]
 
-==== WCAG2ICT Dokument
+=== Einordnung des Prüfschritts nach WCAG2ICT
 Anforderung 2.4.1 Bypass Blocks in https://www.w3.org/TR/wcag2ict/#bypass-blocks[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
