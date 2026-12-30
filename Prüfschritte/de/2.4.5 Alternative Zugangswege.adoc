@@ -48,4 +48,5 @@ Sind die Apps miteinander verbunden, d.h. eine App ist von einer anderen App der
   2.4.5 Multiple Ways] (Level AA)
 
 === Einordnung des Prüfschritts nach WCAG2ICT
+Anforderung 2.4.5 Multiple Ways in https://www.w3.org/TR/wcag2ict/#multiple-ways[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
 
