@@ -22,7 +22,7 @@ Der Prüfschritt ist anwendbar, wenn die App Teil einer Gruppe von Apps (https:/
 
 === 2. Prüfung
 
-Prüfen, ob die App individuell auf mindestens zwei verschiedenen Wegen aufrufbar ist, z.B. durch Aktivieren des App-Icons auf dem Home screen oder in einem Ordner oder über eine Suchfunktion der zugrundeliegenden Plattform (Betriebssystem).
+Prüfen, ob die App individuell auf mindestens zwei verschiedenen Wegen aufrufbar ist, z.B. durch Aktivieren des App-Icons auf dem Homescreen oder in einem Ordner oder über eine Suchfunktion der zugrundeliegenden Plattform (Betriebssystem).
 
 === 3. Hinweis
 
