@@ -4,20 +4,23 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Verschiedene Inhaltsbereiche wie Navigation, Suche oder Seiteninhalt können
-von Nutzenden assistiver Technologien übersprungen werden.
-Der Aufbau der Ansicht soll für diese Nutzenden unabhängig von der Darstellung deutlich werden.
-Mindestens eine der folgenden Voraussetzungen soll erfüllt sein:
-
-* Wenn die Ansicht klar unterschiedene Bereiche hat, sind diese über die Bereichsnavigation erreichbar
-* Es werden Bereichsüberschriften eingesetzt, die über die Überschriftennavigation erreichbar sind
+Wenn die App Teil einer Gruppe von Apps (set of software) ist, lassen sich Bereiche (z.B. Navigation, Hauptinhalt, Formulare oder Fußbereich von Nutzenden assistiver Technologien auf gleiche Weise überspringen wie in anderen Apps der Gruppe. 
+Diese schließt nicht aus, dass es abhängig von Funktionsumfang der App Abweichungen bez. der Anzahl oder Funktion von Bereichen gibt.
 
 == Warum wird das geprüft?
 
-Visuell werden Ansichten häufig mit Mitteln wie abgesetzte Kopf- oder Fußbereiche mit Navgation, 
-durch Überschriften, Formulare oder auch durch anders visuell voneinander unterscheidene Bereiche gegliedert.
-Dank dieser Gleiderung wissen Nutzende, was zusammengehört,
+Wenn eine App die Teil einer Gruppe zusammengehöriger Apps ist, 
+die bestimmte Bereiche (etwa Navigation) wiederholt einsetzen, 
+soll diese Bereiche auf gleiche Weise übersprungen werden können, 
+so dass Nutzende Erfahrungen aus der Nutzung einer App der Gruppe 
+auch auf die Nutzung einer anderen App der Gruppe übertragen können. 
+
+Visuell werden Apps häufig mit Mitteln wiederkehrende Kopf- oder Fußbereiche mit Navigation, 
+durch gleichartige Überschriften, oder auchanders visuell voneinander unterschiedene Bereiche gegliedert.
+Dank dieser Gliederung wissen Nutzende, was zusammengehört,
 können die Ansicht leichter überblicken und gezielter auf Inhalte zugreifen.
+
+Hinweis: Anders als in der Prüfung von Websites, bei der sich die Prüfung auf wiederkehrende Inhaltsblöcke in zusammengehörigen Seitenbereichen bezieht, wird diese Anforderung in dem https://www.w3.org/TR/wcag2ict/#applying-sc-2-4-1-bypass-blocks-to-non-web-documents-and-software[WCAG2ICT-Dokument] auf "sets if software" nicht "sets of pages" bzw, "sets of views" innwerhalb einer Aopp bezogen. 
 
 Nutzende, die diese visuelle Ordnung nicht nutzen können – zum Beispiel,
 weil sie blind sind – sind darauf angewiesen, dass die Struktur unabhängig von der Darstellung
@@ -29,110 +32,18 @@ Screenreader-Nutzende könenn dann mittels ihrer Bereichsnavigation oder Übersc
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn es auf der Seite deutlich voneinander
-abgegrenzte Bereiche gibt, etwa Navigation und Inhalt.
-Das ist bei informationsorientierten Seiten meist der Fall.
+Der Prüfschritt ist anwendbar, die App teil einer Gruppe von Apps (set of software) ist und in dieser Gruppe von Apps bestimmte Stukturen (z.B. eine Navigation am Anfang oder Ende der Ansichten) wiederholt eingesetzt werden. Da die meisten Apps nicht als Teil einer Gruppe von Apps anzusehen sind ist dieser Prüfschritt meist nicht anwendbar.
 
 === 2. Prüfung
 
-==== 2.1 Sprunglink-Prüfung
-
-Wenn Sprunglinks vorhanden sind, prüfen, ob die folgenden Anforderungen
-erfüllt sind:
-
-* Sprunglinks verschieben beim Auslösen den Tastaturfokus zum angegebenen
-  Bereich (bzw. beim Überspringen von Inhaltsblöcken auf den Inhalt direkt
-  nach dem zu überspringenden Bereich)
-* Sprunglinks sind entweder permanent sichtbar oder werden bei Fokuserhalt
-  eingeblendet
-* Sprunglinks am Seitenbeginn sind die ersten fokussierbaren Elemente der
-  Tabreihenfolge (oder ggf. die ersten nach einem Cookie-Bannner oder Dialog)
-* Sprunglinks zum Überspringen von Inhaltsblöcken sind das letzte
-  fokussierbare Element vor dem zu überspringenden Inhaltsblock oder dessen
-  erster Link
-
-==== 2.2 Prüfung der HTML5 Bereichsauszeichnung bzw. der entsprechenden WAI-ARIA document landmarks
-
-. Seite im Firefox aufrufen.
-. Quelltextanalyse: Prüfen, ob die verschiedenen Seitenbereiche durch die
-  Auszeichnung mit ``header, nav, main, aside, footer`` sinnvoll erschlossen
-  werden.
-. Das https://www.bitvtest.de/bitv_test/das_testverfahren_im_detail/werkzeugliste.html#landmarksbm[
-  Landmarks bookmarklet] aufrufen.
-  Die document landmarks werden nun, wenn vorhanden, hervorgehoben.
-. Wenn document landmarks eingesetzt werden, prüfen, ob die Zuordnung der Rollen
-  (z. B. ``navigation, main``) korrekt ist und dem Aufbau der Seite entspricht.
-. Sind mehrere Navigationsbereiche mit `nav` oder `role="navigation"`
-  ausgezeichnet,  prüfen, ob sie mit `aria-label` oder `aria-labelledby`
-  sinnvoll bezeichnet und damit unterscheidbar sind.
-
-==== 2.3 Prüfung der Bereichsüberschriften
-
-. Seite im Firefox aufrufen.
-. Das https://webtest.bitv-test.de/bookmarklets.html#gegliedert[
-  Bookmarklet "Inhalte gegliedert"] oder ein anderes Bookmarklet zur Anzeige von Überschriften aufrufen.
-. Die Bereichsüberschriften im Zusammenhang mit den durch sie strukturierten
-  Inhalten ansehen und prüfen, ob sie aussagekräftig sind, die
-  Strukturelemente für Überschriften nutzen, und die Inhaltsbereiche der
-  Seite korrekt gliedern.
-
-==== 2.4 Prüfung von iframe-Titeln
-
-. Seite im Firefox aufrufen.
-. In der Web Developer Toolbar die Funktion _Outline > Outline Frames_ aufrufen.
-. Dann ebenfalls in der Web Developer Toolbar die Funktion _Information >
-  Display Element Information_ aufrufen.
-  Der Cursor wird nun als Fadenkreuz angezeigt.
-. Mit dem Fadenkreuz die Kante der hervorgehobenen iframes anklicken und für alle iframes, die Inhalte haben prüfen,
-  ob für alle iframes ein aussagekräftiger ``title``-Text vorhanden ist. Dies kann z.B. sein "Werbung", "Social Media", oder die Kurzbezeichnung eines im iframe eingebundenen Videos.
-. Wenn iframes leer sind, also keine Inhalte haben, sollten Sie über das `hidden` oder ària-hidden`-Attribut versteckt sein.
+. Prüfen of Bereiche der App auf ähnliche Weise visuell strukturiert sind wie in den anderen Apps der Gruppe, sich also Strukturen wiederholen.
+. Ist das der Fall, Screenreader aktivieren.
+. Mittels Bereichsnavigation oder die Überschriften-Navigation des Screenreaders prüfen, ob sich Bereiche überspringen lassen.
 
 === 3. Hinweise
 
-==== Eigenständige Bereiche
-
-Eigenständige Bereiche sind zum Beispiel:
-
-* Navigationsbereiche (Hauptnavigation, Servicenavigation, Bereichsnavigation)
-* Hauptinhaltsbereich
-* Zusätzliche Inhalte
-* Fußbereich
-
-Der Fußbereich wird nicht als eigenständiger Bereich gewertet, wenn dort
-lediglich redundante Links, Copyright-Hinweise oder Angaben zum Erstellungs-
-oder Änderungsdatum stehen.
-
-==== Hinweis zu Sprunglinks und Document Landmarks
-
-Das Fehlen von Sprunglinks und die Nichtverwendung von WAI-ARIA Document
-Landmarks werden nicht grundsätzlich negativ bewertet. Es hängt vom Inhalt und von der Komplextät der Seiten ab, 
-ob ein Mechanismus zum Überspringen von Bereichen erforderlich ist.
-
-==== Hinweis zu mehrfach verwendeten Landmarks bzw. HTML5-Elemente für Bereiche
-
-Wird eine WAI-ARIA document landmark bzw. ein HTML5-Element für Bereiche
-mehrfach verwendet (z. B. `role="navigation"` oder ``nav``), sollte sie mit
-Hilfe von `aria-label` oder `aria-labelledby` aussagekräftig benannt werden.
-
-==== Hinweis zu Sie-sind-hier"-Navigationen
-
-Gemeint ist die "Sie-sind-hier"-Navigation am Seitenanfang
-(auch breadcrumb trail oder Krümelpfad).
-Wenn Breadcrumbs als Listen ausgezeichnet sind, brauchen sie einen
-(eventuell versteckten) vorangestellten Hinweis wie "Seitenpfad", "Sie sind
-hier", oder "Navigationspfad" um so für Screenreader-Nutzer von anderen Menüs
-unterscheidbar zu sein.
-
-==== Hinweis zu iframes
-
-Im ``title``-Attribut soll der Zweck oder Inhalt, nicht aber die Lage des
-Frames auf dem Bildschirm angegeben werden (siehe
-ifdef::env_embedded[9.2.4.2 "Sinnvolle Dokumenttitel").]
-ifndef::env_embedded[]
-  <<9.2.4.2 Sinnvolle Dokumenttitel.adoc#,9.2.4.2 Sinnvolle Dokumenttitel>>).
-endif::env_embedded[]
-Angemessene ``title``-Attribute sind zum Beispiel "Werbung" und "Social Media",
-nicht jedoch "top" oder "rechts".
+* Die Anforderung 2.4.1 der WCAG2ICT-Dokuments weist in https://www.w3.org/TR/wcag2ict/#h-note-105[NOTE 3] darauf hin, dass die gleichartige Bereichsgleiderung wiederholter Bereich innerhalb der App zwar normativ nicht verlang ist, aber als "best practice" gilt. 
+* Die Mobile Accessibility Task Force schlägt vor, die Anforderung niocht auf Grupen von Apps, sondern bereiche innerhalb der App zu beziehen. Siehe das Issue https://github.com/w3c/matf/issues/11[Definition of "set of Web pages / set of software programs" in mobile application context #11]
 
 === 4. Bewertung
 
@@ -184,103 +95,5 @@ endif::env_embedded[]
 * https://www.w3.org/WAI/WCAG21/quickref/#bypass-blocks[
   2.4.1 Bypass Blocks (Level A)]
 
-==== Techniques
-
-===== General Techniques
-
-* https://www.w3.org/WAI/WCAG21/Techniques/general/G1.html[
-  G1: Adding a link at the top of each page that goes directly to the main
-  content area]
-* https://www.w3.org/WAI/WCAG21/Techniques/general/G115.html[
-  G115: Using semantic elements to mark up structure]
-* https://www.w3.org/WAI/WCAG21/Techniques/general/G123.html[
-  G123: Adding a link at the beginning of a block of repeated content to go to
-  the end of the block]
-* https://www.w3.org/WAI/WCAG21/Techniques/general/G124.html[
-  G124: Adding links at the top of the page to each area of the content]
-* https://www.w3.org/WAI/WCAG21/Techniques/general/G130.html[
-  G130: Providing descriptive headings]
-* https://www.w3.org/WAI/WCAG21/Techniques/general/G140.html[
-  G140: Separating information and structure from presentation to enable
-  different presentations]
-
-===== HTML Techniques
-
-* https://www.w3.org/WAI/WCAG21/Techniques/html/H42.html[
-  H42: Using h1-h6 to identify headings]
-* https://www.w3.org/WAI/WCAG21/Techniques/html/H64.html[
-  H64: Using the title attribute of the frame and iframe elements]
-* https://www.w3.org/WAI/WCAG21/Techniques/html/H69.html[
-  H69: Providing heading elements at the beginning of each section of content]
-* https://www.w3.org/WAI/WCAG21/Techniques/html/H97.html[
-  H97: Grouping related links using the nav element]
-
-===== ARIA Techniques
-
-* https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA11.html[
-  ARIA11: Using ARIA landmarks to identify regions of a page]
-* https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA13.html[
-  ARIA13: Using aria-labelledby to name regions and landmarks]
-
-== Quellen
-
-=== WCAG 2.1 Hinweis zum Unterschied von `name` und `title`
-
-[.BLOCK_LANG_EN]
-____
-The `title` attribute is not interchangeable with the `name` attribute.
-The title labels the frame for users; the name labels it for scripting and
-window targeting.
-The name is not presented to the user, only the title is.
-____
-
-(https://www.w3.org/WAI/WCAG21/Techniques/html/H64.html[
-H64: Using the title attribute of the frame and iframe elements])
-
-=== WCAG 2.1 Verknüpfung von WAI ARIA document landmarks und Text
-
-[.BLOCK_LANG_EN]
-____
-The purpose of this technique is to provide names for regions of a page that
-can be read by assistive technology.
-The aria-labelledby attribute provides a
-way to associate an section of the page marked up as a region or landmarks
-with text that is on the page that labels it.
-____
-
-(https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA13.html[
-ARIA13: Using aria-labelledby to name regions and landmarks])
-
-=== Ergänzung von HTML5 Elementen mit WAI ARIA
-
-Script, das bei HTML5 Elementen automatisch ARIA-Rollen ergänzt:
-https://github.com/yatil/accessifyhtml5.js[
-Polyfill accessifyhtml5.js von Yatil]
-
-== Fragen zu diesem Prüfschritt
-
-=== Müssen die Bereiche der Webseite durch ``h1``-Überschriften ausgezeichnet werden?
-
-Bei den meisten Webangeboten sind bestimmte Bereiche durchgängig für die
-Navigation reserviert.
-Andere wiederkehrende Bereich können etwa die Suche oder
-der Seitenkopf sein.
-Diese Bereiche sind auf allen Seiten des Angebots gleich
-aufgebaut und gestaltet.
-Sie haben keinen engen Bezug zum besonderen
-Seiteninhalt, sind eigentlich nicht den einzelnen Seiten, sondern eher dem
-Webauftritt als ganzen zuzurechnen.
-Es liegt daher nahe, die Navigation, den
-Inhaltsbereich und weitere klar abgegrenzte Bereiche der Seite jeweils mit
-einer `h1`-Hauptüberschrift zu versehen.
-
-Es gibt jedoch auch andere Möglichkeiten, Seitenbereiche auszuzeichnen, etwa
-durch ``h5``- oder ``h6``-Überschriften, falls diese in der Gliederung der
-Seiteninhalte nicht verwendet werden (vergleiche den Artikel auf
-einfach-für-alle:
-http://www.einfach-fuer-alle.de/artikel/ueberschriften-strukturen-in-html/[
-"Passende Überschrift hier einsetzen"])
-
-Vom BITV-Test werden unterschiedliche Herangehensweisen akzeptiert.
-Es muss in jedem Fall geprüft werden, ob Überschriften konsistent eingesetzt
-werden, um die Seiten-Bereiche und deren Inhalte zu erschließen.
+==== WCAG2ICT Dokument
+https://www.w3.org/TR/wcag2ict/[Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) - W3C Group Note 11 December 2025]
