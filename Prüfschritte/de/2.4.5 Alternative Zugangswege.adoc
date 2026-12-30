@@ -9,7 +9,7 @@ Wenn die App Teil einer Gruppe von Apps ist (https://www.w3.org/TR/wcag2ict/#set
 == Warum wird das geprüft?
 
 Apps in einer Gruppe sollten individuell erreichbar sein. Benutzer bevorzugen verschiedene Zugangswege, um zu der App zu gelangen.
-Manche orientieren sich an Datei-Verzeichnissen bzw. Auflistungen von App-Icons auf den Home-Screens (die hier der Sitemap einer Website entspechen), andere ziehen eine Suchfunktion vor.
+Manche orientieren sich an Datei-Verzeichnissen bzw. den rasterartigen Auflistungen von Apps auf den Home-Screens (die hier der Sitemap einer Website entspechen), andere ziehen eine Suchfunktion vor.
 Gerade sehbehinderte Benutzer kommen oft schneller über eine Suche zu den gewünschten Inhalten.
 
 Deshalb sollte die App über verschiedene Zugangswege zu den Inhalten bereitstellen.
