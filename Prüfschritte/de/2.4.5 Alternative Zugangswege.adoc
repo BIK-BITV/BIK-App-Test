@@ -30,7 +30,7 @@ Sind die Apps miteinander verbunden, d.h. eine App ist von einer anderen App der
 
 === 4. Bewertung
 ==== Erfüllt
-* Die App lässt sich auf mindestens zwei verscheidene Weisen aufrufen.
+* Die App lässt sich auf mindestens zwei verschiedenen Wegen aufrufen.
 
 == Einordnung des Prüfschritts
 
